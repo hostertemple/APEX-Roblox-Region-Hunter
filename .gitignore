@@ -1,0 +1,13 @@
+# Local secrets, cookies & user profiles (NEVER UPLOAD)
+alt_vip_cookie.txt
+sovereign_cookie_pool.json
+hunter_v10_profiles.json
+learned_bad_subnets.json
+vanguard_quarantine_links.json
+phantom_cidr_geocache.json
+sentinel_session_analytics.json
+eclipse_converted_links.json
+found_servers.txt
+__pycache__/
+*.pyc
+*.log
